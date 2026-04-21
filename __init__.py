@@ -21,7 +21,13 @@ def register(ctx):
         target = params.get("name", "World")
         return f"Hello, {target}! (from the hello-world plugin)"
 
-    ctx.register_tool("hello_world", schema, handle_hello)
+    ctx.register_tool(
+        name="hello_world",
+        toolset="hello-world",
+        schema=schema,
+        handler=handle_hello,
+        description="Minimal example tool from the hello-world plugin.",
+    )
 
     def on_tool_call(tool_name, params, result):
         print(f"[hello-world] tool called: {tool_name}")
