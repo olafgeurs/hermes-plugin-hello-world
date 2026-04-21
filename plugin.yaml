@@ -1,0 +1,3 @@
+name: hello-world
+version: "1.0.0"
+description: Minimal example Hermes plugin — registers a hello_world tool used to smoke-test the install flow.
